@@ -1,5 +1,11 @@
 # Library Management System
 
+<p align="center">
+  <strong>🧪 Local Project — no public demo currently configured</strong>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/shreyaa-hash/Library_mangement"><strong>💻 Source Code</strong></a>
+</p>
+
 A Python console-based library management project that uses object-oriented programming and CSV-backed records to manage books. It also includes simple analytics, book recommendations, and a simulated RFID-style issue workflow.
 
 ## Features
